@@ -1,4 +1,4 @@
-# LinkedIn Yazısı — "Odaklı" (Mühendislik Başarısı)
+
 
 **Hedef Kitle:** CTO'lar, Ürün Müdürleri ve Yazılım Geliştiriciler.
 
